@@ -1,0 +1,25 @@
+# Compiled executables and object files (MinGW GCC / MSVC)
+*.exe
+*.o
+*.obj
+*.out
+*.dll
+*.lib
+*.a
+*.pdb
+*.ilk
+
+# Compiler output, benchmark results, and terminal run logs
+build_output.txt
+bench_*.txt
+log_*.txt
+run_*.txt
+*.log
+
+# Microsoft Office temporary lock files
+~$*
+
+# Editor and Windows OS metadata
+.vscode/
+Thumbs.db
+desktop.ini

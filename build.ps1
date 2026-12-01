@@ -1,0 +1,1 @@
+gcc -std=c11 -O2 -Wall -Wextra @args -I "C:\Program Files (x86)\Microsoft SDKs\MPI\Include" -I "C:\Program Files (x86)\Microsoft SDKs\MPI\Include\x64" -L "C:\Program Files (x86)\Microsoft SDKs\MPI\Lib\x64" -lmsmpi -o battleship.exe
